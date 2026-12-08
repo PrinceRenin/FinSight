@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>FinSight: your money, understood, on your own PC</title>
+  <meta name="description" content="FinSight reads your bank statements and shows where your money goes: insights, forecast, income tax, a map of your spending. Private and offline, for Windows.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/icon-256.png">
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="download.js" defer></script>
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="top">
+    <a class="brand" href="#">
+      <img src="favicon.svg" alt="" width="28" height="28">
+      <span>Fin<em>Sight</em></span>
+    </a>
+    <nav aria-label="Page">
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Personal finance for Windows</p>
+      <h1>See the <em class="aurora-text">whole picture</em>, without handing it to anyone</h1>
+      <p class="lede">FinSight reads your bank statements and shows where your money goes: spending, trends, a forecast,
+        your income tax and even a map of where you paid. Everything stays on your PC, encrypted with your passcode.</p>
+      <div class="cta">
+        <a class="button" id="download" href="https://github.com/PrinceRenin/FinSight/releases">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+          <span id="download-label">Download for Windows</span>
+        </a>
+        <p class="meta" id="download-meta">Windows 10 or 11, 64-bit. Free.</p>
+      </div>
+      <p class="notes" id="download-notes" hidden><a id="notes-link" href="https://github.com/PrinceRenin/FinSight/releases">What's new in this version</a></p>
+      <figure class="shot hero-shot">
+        <picture>
+          <source srcset="img/dashboard-light.webp" media="(prefers-color-scheme: light)">
+          <img src="img/dashboard-dark.webp" width="1440" height="900" alt="The FinSight dashboard: money in, money out, net, share kept and a 3D landscape of spending per month and category.">
+        </picture>
+      </figure>
+    </section>
+
+    <section id="features" class="features">
+      <h2>What it does</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Import your statements</h3>
+          <p>CSV, Excel and PDF statements from your banks, and PhonePe exports. Password-protected PDFs open with the
+            password you type, which is never stored.</p>
+        </article>
+        <article class="card">
+          <h3>Sorted for you</h3>
+          <p>Transactions are put into categories by rules that learn from your corrections. A payment that appears in
+            both PhonePe and your bank counts once.</p>
+        </article>
+        <article class="card">
+          <h3>Dashboard and forecast</h3>
+          <p>Money in and out, what you kept, spending by category and month, and a forecast built from your regular
+            payments.</p>
+        </article>
+        <article class="card">
+          <h3>Income tax (India)</h3>
+          <p>Old and new regime side by side, what you owe or get back after TDS, and ways to pay less, with what each
+            would save. Import Form 16 or payslips to fill it in.</p>
+        </article>
+        <article class="card">
+          <h3>People and household</h3>
+          <p>Say whose each account is, then see everyone together or one person at a time. Tax is worked out per
+            person.</p>
+        </article>
+        <article class="card">
+          <h3>A map of your spending</h3>
+          <p>Import your Google location history to see where payments happened. The file is read and dropped; only
+            the matches are kept.</p>
+        </article>
+      </div>
+
+      <div class="gallery">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/transactions-light.webp" media="(prefers-color-scheme: light)">
+            <img src="img/transactions-dark.webp" width="1440" height="900" loading="lazy" alt="The transactions list, with categories such as Fuel, Groceries and Investments.">
+          </picture>
+          <figcaption>Every transaction, categorized</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture>
+            <source srcset="img/tax-light.webp" media="(prefers-color-scheme: light)">
+            <img src="img/tax-dark.webp" width="1440" height="900" loading="lazy" alt="Income tax under the new and old regime side by side, with ways to pay less.">
+          </picture>
+          <figcaption>Old vs new regime, and ways to pay less</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture>
+            <source srcset="img/map-light.webp" media="(prefers-color-scheme: light)">
+            <img src="img/map-dark.webp" width="1440" height="900" loading="lazy" alt="A map with circles where payments happened, and a list of top places by spend.">
+          </picture>
+          <figcaption>Where your money went</figcaption>
+        </figure>
+      </div>
+      <p class="small">Screenshots use made-up data. FinSight has a dark and a light theme.</p>
+    </section>
+
+    <section id="privacy" class="privacy">
+      <h2>Your data stays on your PC</h2>
+      <div class="grid two">
+        <div class="point">
+          <h3>No account, no cloud</h3>
+          <p>FinSight runs entirely on your computer. There is no FinSight server, no sign-up and no tracking.</p>
+        </div>
+        <div class="point">
+          <h3>Encrypted with your passcode</h3>
+          <p>Your transactions are stored encrypted. FinSight asks for your passcode at every start and after 15 idle
+            minutes. A recovery key, shown once, lets you back in if you forget it.</p>
+        </div>
+        <div class="point">
+          <h3>Nothing leaves unless you turn it on</h3>
+          <p>Two features are off until you switch them on: <strong>AI help</strong> (category suggestions send only
+            transaction descriptions; tax suggestions send only rounded totals, never names, PAN or account numbers)
+            and <strong>street maps</strong> (map pictures from OpenStreetMap, which sees the area you view, never your
+            payments).</p>
+        </div>
+        <div class="point">
+          <h3>Yours to remove</h3>
+          <p>Uninstalling FinSight deletes its data from your PC. Export anything you want to keep first.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="install">
+      <h2>Install</h2>
+      <ol class="steps">
+        <li><strong>Download</strong> the installer above and run it. It installs for your Windows account only and
+          needs no admin rights.</li>
+        <li><strong>If Windows warns about an "unknown publisher",</strong> click <em>More info</em>, then <em>Run
+          anyway</em>. The installer isn't code-signed yet; this is planned.</li>
+        <li><strong>Create a passcode</strong> on first launch and store the <strong>recovery key</strong> somewhere
+          safe. It is shown only once.</li>
+        <li><strong>Import a statement</strong> and explore.</li>
+      </ol>
+      <p class="small">To check your download is intact, compare its SHA-256 with the one in the release notes.</p>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>Questions</h2>
+      <details>
+        <summary>How do I update?</summary>
+        <p>Download the new installer and run it over the installed app. Your data is kept.</p>
+      </details>
+      <details>
+        <summary>What happens if I uninstall?</summary>
+        <p>Your FinSight data is deleted with the app. Export anything you want to keep first.</p>
+      </details>
+      <details>
+        <summary>I forgot my passcode.</summary>
+        <p>Use the recovery key you saved on first launch. If both are lost, the data can't be recovered: that is
+          what keeps it safe.</p>
+      </details>
+      <details>
+        <summary>Does it work with my bank?</summary>
+        <p>FinSight reads CSV, Excel and PDF statements, including common Indian bank layouts, and PhonePe exports. If
+          a statement isn't read correctly, please open an issue and describe the layout (never attach a real
+          statement).</p>
+      </details>
+      <details>
+        <summary>Is the tax figure my filed return?</summary>
+        <p>No. It's an estimate to plan with. Check it against your Form 16 and the official rules before filing.</p>
+      </details>
+      <details>
+        <summary>Is it open source?</summary>
+        <p>No. The app is free to use but its source code isn't published. This site and the release notes live in
+          the public <a href="https://github.com/PrinceRenin/FinSight">FinSight repository</a>.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>
+      <a href="https://github.com/PrinceRenin/FinSight/releases">All releases</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/PrinceRenin/FinSight/security/policy">Report a security problem</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/PrinceRenin/FinSight/issues">Feedback</a>
+    </p>
+    <p class="small">FinSight is not affiliated with any bank, payment app or tax authority.</p>
+  </footer>
+</body>
+</html>
