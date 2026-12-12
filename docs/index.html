@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>FinSight: your money, understood, on your own PC</title>
-  <meta name="description" content="FinSight reads your bank statements and shows where your money goes: insights, forecast, income tax, a map of your spending. Private and offline, for Windows.">
+  <meta name="description" content="FinSight reads your bank statements and shows where your money goes: insights, balances, budgets, forecast, income tax, a map of your spending. Private and offline, for Windows.">
   <meta name="color-scheme" content="dark light">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/icon-256.png">
@@ -57,13 +57,15 @@
       <div class="grid">
         <article class="card">
           <h3>Import your statements</h3>
-          <p>CSV, Excel and PDF statements from your banks, and PhonePe exports. Password-protected PDFs open with the
-            password you type, which is never stored.</p>
+          <p>CSV, Excel and PDF statements, including State Bank of India, Standard Chartered, Canara and ICICI, plus
+            PhonePe and Google Pay exports. Password-protected PDFs open with the password you type, which is never
+            stored. A built-in guide explains each format.</p>
         </article>
         <article class="card">
           <h3>Sorted for you</h3>
-          <p>Transactions are put into categories by rules that learn from your corrections. A payment that appears in
-            both PhonePe and your bank counts once.</p>
+          <p>Transactions are put into categories by rules that learn from your corrections, and a new rule shows
+            what it will change before you save it. A payment that appears in both a payment app and your bank counts
+            once.</p>
         </article>
         <article class="card">
           <h3>Dashboard and forecast</h3>
@@ -183,9 +185,10 @@
       </details>
       <details>
         <summary>Does it work with my bank?</summary>
-        <p>FinSight reads CSV, Excel and PDF statements, including common Indian bank layouts, and PhonePe exports. If
-          a statement isn't read correctly, please open an issue and describe the layout (never attach a real
-          statement).</p>
+        <p>FinSight reads CSV, Excel and PDF statements, and PhonePe and Google Pay exports. State Bank of India,
+          Standard Chartered, Canara and ICICI statements are tested; most other statements with a clear heading row
+          (Date, Narration, Withdrawal, Deposit, Balance) work too, so preview before importing. If a statement isn't
+          read correctly, please open an issue and describe the layout (never attach a real statement).</p>
       </details>
       <details>
         <summary>Is the tax figure my filed return?</summary>

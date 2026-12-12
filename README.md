@@ -3,8 +3,11 @@
 Track your expenses. Gain better insights. Keep everything local.
 
 FinSight reads your bank statements and shows where your money goes: spending, trends, daily closing balances, category
-budgets, a forecast, your income tax (India) and a map of where you paid. It runs on Windows and everything stays on your PC, encrypted with your
-passcode.
+budgets, a forecast, your income tax (India) and a map of where you paid. It runs on Windows and everything stays on
+your PC, encrypted with your passcode.
+
+It reads CSV, Excel and PDF statements, including State Bank of India, Standard Chartered, Canara and ICICI, and PhonePe
+and Google Pay exports.
 
 **[Download page](https://princerenin.github.io/FinSight/)** · **[All releases](https://github.com/PrinceRenin/FinSight/releases)**
 
