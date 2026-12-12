@@ -2,8 +2,8 @@
 
 Track your expenses. Gain better insights. Keep everything local.
 
-FinSight reads your bank statements and shows where your money goes: spending, trends, a forecast, your income tax
-(India) and a map of where you paid. It runs on Windows and everything stays on your PC, encrypted with your
+FinSight reads your bank statements and shows where your money goes: spending, trends, daily closing balances, category
+budgets, a forecast, your income tax (India) and a map of where you paid. It runs on Windows and everything stays on your PC, encrypted with your
 passcode.
 
 **[Download page](https://princerenin.github.io/FinSight/)** · **[All releases](https://github.com/PrinceRenin/FinSight/releases)**
@@ -17,8 +17,12 @@ passcode.
 
 Windows 10 or 11, 64-bit.
 
-- **Updating:** run the newer installer over the installed app. Your data is kept.
-- **Uninstalling deletes your FinSight data.** Export anything you want to keep first.
+- **Updating:** run the newer installer. When it says FinSight is already installed, choose **Do not uninstall**:
+  it updates in place and keeps your data.
+- **Updating from 0.4.0 or older:** choosing *Uninstall before installing* there deletes your data, because those
+  versions' uninstaller removes it. Choose **Do not uninstall**, or first make a move file in
+  **Settings → Move to another computer**.
+- **Uninstalling keeps your data** (from 1.0.0) unless you tick **Delete the application data** in the uninstaller.
 - **Checking your download:** each release lists the installer's SHA-256. In PowerShell:
   `Get-FileHash .\FinSight_<version>_x64-setup.exe`.
 
